@@ -1,2 +1,4 @@
-# PassAudit dependencies
-# Currently using Python standard library only
+# Runtime dependencies
+
+# Development / testing
+pytest>=8.0
